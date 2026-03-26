@@ -1,0 +1,5 @@
+python-telegram-bot==21.1
+requests==2.31.0
+python-dotenv==1.0.1
+youtube-transcript-api==0.6.2
+apscheduler>=3.10,<4
